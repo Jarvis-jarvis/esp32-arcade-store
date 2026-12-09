@@ -23,15 +23,15 @@
    "sha256": "6f206b3addd19b39663fc25145d515e4ebb1ba92ac28a7414e07885e420553f9"
   },
   {
-   "id": "neon-arena",
-   "title": "NEON ARENA",
-   "desc": "testing",
-   "icon": "🎮",
-   "c1": "#7c8cff",
-   "c2": "#a78bfa",
-   "ver": 1,
-   "size": 65712,
-   "sha256": "378c1b8f6811acb9e8f5941a94381bc61e3e65a40d605bda099acca048454e1a"
-  }
+      "id": "neon-arena",
+      "title": "NEON ARENA",
+      "desc": "testing the game",
+      "icon": "🎮",
+      "c1": "#7c8cff",
+      "c2": "#a78bfa",
+      "ver": 1,
+      "size": 68684,
+      "sha256": "6f909085f7835367787103c3dd1ae40d10213440a7936b5a1a1f1f627b5bb97f"
+    }
  ]
 }
