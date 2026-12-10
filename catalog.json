@@ -32,6 +32,18 @@
       "ver": 1,
       "size": 68684,
       "sha256": "6f909085f7835367787103c3dd1ae40d10213440a7936b5a1a1f1f627b5bb97f"
-    }
+    },
+  {
+  "id": "arena",
+  "title": "3D Arena fight",
+  "desc": "3d fighting",
+  "icon": "🎮",
+  "c1": "#7c8cff",
+  "c2": "#a78bfa",
+  "ver": 1,
+  "size": 1183138,
+  "sha256": "4a438fc62dcd166e0defcc250d363afdfb4294f4510b1488fab5aaadab05810a"
+}
+
  ]
 }
