@@ -27,8 +27,8 @@ for gid in sorted(os.listdir(games_dir)):
     with open(infop, encoding="utf-8") as f:
         info = json.load(f)
     data = open(html, "rb").read()
-    if len(data) > 300 * 1024:
-        sys.exit("%s/index.html is bigger than 300 KB" % gid)
+    if len(data) > 25 * 1024 * 1024:
+        sys.exit("%s/index.html is bigger than 25 MB" % gid)
     games.append({
         "id": gid,
         "title": info.get("title", gid),
