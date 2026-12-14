@@ -43,7 +43,19 @@
   "ver": 1,
   "size": 1183138,
   "sha256": "4a438fc62dcd166e0defcc250d363afdfb4294f4510b1488fab5aaadab05810a"
+},
+  {
+  "id": "apex-drive-supercar-amp-hypercar-racing",
+  "title": "Apex Drive - Supercar",
+  "desc": "how fast can you go?",
+  "icon": "🎮",
+  "c1": "#ff7a7a",
+  "c2": "#fb89d1",
+  "ver": 1,
+  "size": 13196867,
+  "sha256": "24a7211376b9b9af5a62be5210af5faef90f570b6b428b2eee2fbc64e7905b64"
 }
+
 
  ]
 }
